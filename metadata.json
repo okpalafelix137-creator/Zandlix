@@ -1,0 +1,6 @@
+{
+  "name": "Easy to Find",
+  "description": "A comprehensive digital ledger and receipt manager for university students to track faculty fees, NACOSS payments, departmental dues, medical charges, and other related university expenses across all academic years to ensure a hassle-free, fully-documented clearance process for graduation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
